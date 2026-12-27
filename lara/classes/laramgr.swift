@@ -1038,6 +1038,13 @@ final class laramgr: ObservableObject {
         }
     }
 
+    // Serialize RemoteCall-backed tweak work with RemoteCall teardown so an
+    // in-flight call completes before destroy(). Callers must capture proc
+    // only while the session is ready.
+    func enqueueRemoteCallWork(_ work: @escaping () -> Void) {
+        cleanupQueue.async(execute: work)
+    }
+
     func stashKRWToLaunchd(completion: ((Bool) -> Void)? = nil) {
         guard dsready, !rcrunning else {
             completion?(false)

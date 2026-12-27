@@ -17,6 +17,7 @@ struct TweaksView: View {
                 Section(header: HeaderLabel(text: "SpringBoard", icon: "house")) {
                     NavigationLink("RemoteCall Customizer", destination: RemoteView(mgr: mgr))
                         .disabled(!mgr.rcready)
+                    NavigationLink("Dynamic Island (iPad)", destination: DynamicIslandView(mgr: mgr))
                     NavigationLink("Liquid Glass", destination: LiquidGlassView())
                         .disabled(!mgr.vfsready)
                     NavigationLink("SpringBoard Customizer", destination: SpringBoardView(mgr: mgr))

@@ -39,10 +39,13 @@
 "Application State DB cleared. Reboot the device now. Do not rely on respring; it may leave SpringBoard on a black screen. Some widget configuration may be lost." = "Application State DB 已清除。請立即重新啟動裝置。不要依賴Respring；它可能導致 SpringBoard 黑畫面。部分小工具設定可能丟失。";
 "applied %d file(s)" = "已應用 %d 個檔案";
 "applied %d, failed %d" = "已應用 %d 個，失敗 %d 個";
+"Applied to %d view(s)" = "已套用到 %d 個檢視";
 "Applied with some errors:\n\n" = "應用完成，但出現一些錯誤：\n\n";
 "Apply" = "應用";
 "Apply Dock Columns" = "應用 Dock 列數";
+"Apply failed (%d)" = "套用失敗（%d）";
 "Apply Home Screen Grid" = "應用主畫面網格";
+"Apply Island" = "套用動態島";
 "Apply Passcode Theme" = "應用密碼主題";
 "Apply Themes" = "應用主題";
 "Apply Tweaks" = "應用調整";
@@ -54,6 +57,8 @@
 "ASLR:" = "ASLR：";
 "Attempted to apply all tweaks!" = "已嘗試應用所有調整！";
 "Authentication Debug Line" = "認證除錯行";
+"Auto reapply" = "自動重新套用";
+"Auto reapply stopped (%d)" = "自動重新套用已停止（%d）";
 "Backdrops" = "背景";
 "Basic" = "基礎";
 "Blue Notifcation Shadows" = "藍色通知陰影";
@@ -106,6 +111,7 @@
 "Clears SpringBoard's applicationState.db, applicationState.db-wal, and applicationState.db-shm so SpringBoard rebuilds them. Reboot after applying. Respring may leave SpringBoard on a black screen, and some widget configuration may be lost." = "清除 SpringBoard 的 applicationState.db、applicationState.db-wal 和 applicationState.db-shm，以便 SpringBoard 重新產生它們。應用後請重新啟動。Respring可能導致 SpringBoard 黑畫面，且部分小工具設定可能丟失。";
 "Close" = "關閉";
 "Color" = "顏色";
+"Compact" = "緊湊";
 "Completed with errors" = "完成但有錯誤";
 "Confirm" = "確認";
 "Continue" = "繼續";
@@ -175,6 +181,7 @@
 "Disable Charge Sound" = "停用充電提示音";
 "Disable Dialing Sounds" = "停用撥號音";
 "Disable Dynamic Island" = "停用動態島";
+"Disable Dynamic Island Capability" = "停用動態島功能";
 "Disable Emojis" = "停用表情符號";
 "Disable Focus Module" = "停用專注模式模塊";
 "Disable Liquid Glass" = "停用液態玻璃";
@@ -204,6 +211,10 @@
 "Dock columns" = "Dock 列數";
 "Done" = "完成";
 "Dynamic Island" = "動態島";
+"Dynamic Island (iPad)" = "動態島（iPad）";
+"Dynamic Island capability" = "動態島功能";
+"Dynamic Island capability disabled" = "動態島功能已停用";
+"Dynamic Island capability enabled" = "動態島功能已啟用";
 "e.g. 755" = "例如 755";
 "e.g. SpringBoard" = "例如 SpringBoard";
 "Edit" = "編輯";
@@ -214,6 +225,7 @@
 "Eligibility" = "資格";
 "Emojis — %@" = "表情符號 — %@";
 "Enable" = "啟用";
+"Enable Dynamic Island Capability" = "啟用動態島功能";
 "Enable Floating Dock" = "啟用浮動 Dock";
 "Enable Grid App Switcher (Broken animation)" = "啟用網格應用切換器（動畫異常）";
 "Enable Helvetica Font" = "啟用 Helvetica 字型";
@@ -269,6 +281,7 @@
 "Failed to restore MobileGestalt!" = "還原 MobileGestalt 失敗！";
 "Failed to restore pass.json" = "還原 pass.json 失敗";
 "Failed to Stash KRW" = "暫存 KRW 失敗";
+"Failed to update MobileGestalt!" = "更新 MobileGestalt 失敗！";
 "Failed to update pass.json" = "更新 pass.json 失敗";
 "Failed. Check logs." = "失敗。請查看日誌。";
 "Failed: %@" = "失敗：%@";
@@ -294,11 +307,13 @@
 "Fonts & Icons" = "字型與圖示";
 "Force RTL Layout" = "強制從右到左佈局";
 "Found" = "已找到";
+"Found %d aperture view(s)" = "找到 %d 個 Aperture 檢視";
 "Found %d matched paths." = "找到 %d 個匹配路徑。";
 "Frontend rewrite" = "前端重寫";
 "Full" = "完整";
 "Function (symbol or 0xaddr)" = "函數（符號或 0x 位址）";
 "Generic Youtube Tweaks" = "通用 YouTube 調整";
+"Geometry" = "幾何尺寸";
 "Gestalt File" = "Gestalt 檔案";
 "Get Info" = "獲取資訊";
 "Get the needed hashes for Pocket Poster without the need of a PC." = "無需電腦即可獲取 Pocket Poster 所需的雜湊值。";
@@ -312,6 +327,7 @@
 "Grooming leak memory: %d MB held" = "正在整理洩漏記憶體：已占用 %d MB";
 "Group" = "所屬群組";
 "Hardware-Oriented Features" = "硬體向功能";
+"Height" = "高度";
 "Helped me with offsets and lots of other stuff" = "協助提供偏移量及許多其他工作";
 "Hide Delete Icon" = "隱藏刪除圖示";
 "Hide DND Icon" = "隱藏專注模式圖示";
@@ -351,8 +367,12 @@
 "Information" = "資訊";
 "Initalize RemoteCall" = "初始化 RemoteCall";
 "Initialize SBX first. This icon themer uses SBX-backed file reads and writes, then restores backups after the respring fixup." = "請先初始化 SBX。此圖示主題工具使用 SBX 支援的檔案讀寫，並在Respring修復時還原備份。";
+"Initialize SpringBoard RemoteCall" = "初始化 SpringBoard RemoteCall";
 "Initialize System" = "初始化系統";
+"Initialize system first" = "請先初始化系統";
 "Initialize VFS" = "初始化 VFS";
+"Initializing SpringBoard RemoteCall..." = "正在初始化 SpringBoard RemoteCall...";
+"Initializing..." = "正在初始化...";
 "Inspiration." = "靈感來源。";
 "Inspired by Nugget's \"Show Hidden Icons on Home Screen\" tweak. Writes SBIconVisibility to GlobalPreferences. This may not take effect until SpringBoard's Application State DB is rebuilt." = "靈感來自 Nugget 的“在主畫面顯示隱藏圖示”調整。將 SBIconVisibility 寫入 GlobalPreferences。在重建 SpringBoard 的 Application State DB 之前可能不會生效。";
 "Installed Apps" = "已安裝應用";
@@ -366,6 +386,7 @@
 "Invalid Serialized Property List" = "無效的序列化屬性列表";
 "iOS 16 tip: Open Control Center after tapping Initialize RemoteCall. This significantly improves the success rate and speed." = "iOS 16 提示：點擊“初始化 RemoteCall”後開啟控制中心。這可顯著提高成功率和速度。";
 "iOS 16 Warning" = "iOS 16 警告";
+"iPad Bar" = "iPad 長條";
 "iPad Pro 11-inch (4th Gen)" = "iPad Pro 11 英寸（第 4 代）";
 "iPad Pro 11-inch (4th Gen, Cellular)" = "iPad Pro 11 英寸（第 4 代，行動網路）";
 "iPad Pro 11-inch (M4)" = "iPad Pro 11 英寸（M4）";
@@ -433,10 +454,13 @@
 "Metal HUD in All Apps" = "所有應用中的 Metal HUD";
 "MIG filter bypass" = "MIG 過濾器繞過";
 "MobileGestalt" = "MobileGestalt";
+"MobileGestalt CacheExtra is missing." = "MobileGestalt 中缺少 CacheExtra。";
+"MobileGestalt Capability" = "MobileGestalt 功能開關";
 "MobileGestalt is not vaild! Please restart the app." = "MobileGestalt 無效！請重新啟動應用。";
 "Modifies launchd's disabled.plist via RemoteCall to prevent OTA update daemons from running. A reboot is required for changes to take effect." = "通過 RemoteCall 修改 launchd 的 disabled.plist 以阻止 OTA 更新常駐程式執行。更改需要重新啟動才能生效。";
 "Modify Offsets" = "修改偏移量";
 "Modifying MobileGestalt is INCREDIBLY DANGEROUS and may lead to your device getting bricked. Do NOT touch anything in here unless you are absoluetely sure you know what you are doing!" = "修改 MobileGestalt 極其危險，可能導致裝置變磚。除非你完全確定自己在做什麼，否則不要觸碰這裡的任何內容！";
+"Modifying MobileGestalt is risky. The capability change requires a respring; the island geometry is resized separately through RemoteCall." = "修改 MobileGestalt 存在風險。功能變更需要重新啟動 SpringBoard 後才能生效；動態島的幾何尺寸透過 RemoteCall 單獨調整。";
 "Mono" = "等寬";
 "Name cannot be empty." = "名稱不能為空。";
 "Name cannot contain '/'." = "名稱不能包含“/”。";
@@ -457,6 +481,8 @@
 "No pass.json backup" = "沒有 pass.json 備份";
 "No repos added yet." = "尚未添加儲存庫。";
 "No Saved Token." = "沒有已儲存的權杖。";
+"No SystemAperture views found. Check the logs." = "找不到 SystemAperture 檢視。請檢查日誌。";
+"No SystemAperture views found. Probe and check the logs." = "找不到 SystemAperture 檢視。請探測並檢查日誌。";
 "No themes matched your search." = "沒有匹配搜尋的主題。";
 "not .ttc" = "非 .ttc";
 "Not available when a debugger is attached." = "連線除錯器時不可用。";
@@ -464,6 +490,7 @@
 "Not eligible" = "不符合條件";
 "Not enough icons for preview" = "圖示不足以預覽";
 "Not found" = "未找到";
+"Not initialized" = "尚未初始化";
 "Not loaded" = "未載入";
 "NOTE: You will have to click \"Run Exploit\" before you can fetch kernelcache.\n\nDeleting and refetching kernelcache may fix some issues. Try doing this before opening a GitHub issue or asking for support in our [Discord](https://discord.gg/gw8PcRF3Jr) server." = "注意：獲取 Kernelcache 前必須先點擊“執行漏洞利用”。\n\n刪除並重新獲取 Kernelcache 可能修復一些問題。在提交 GitHub Issue 或到我們的 [Discord](https://discord.gg/gw8PcRF3Jr) 伺服器尋求支援前，請先嘗試此操作。";
 "Notes Debug Mode" = "備忘錄除錯模式";
@@ -525,6 +552,8 @@
 "Preparing LZFSE leak trigger" = "正在準備 LZFSE 洩漏觸發器";
 "preparing passcode theme..." = "正在準備密碼主題...";
 "Preview" = "預覽";
+"Probe Aperture Views" = "探測 Aperture 檢視";
+"Probe failed (%d)" = "探測失敗（%d）";
 "Process" = "行程";
 "Process name" = "行程名稱";
 "Process: " = "行程：";
@@ -532,6 +561,7 @@
 "read" = "唯讀";
 "read-write" = "讀寫";
 "Readable" = "可讀";
+"Ready" = "就緒";
 "Reboot your device to see any changes" = "重新啟動裝置以查看更改";
 "Rebuild" = "重建";
 "Rebuild Application State DB" = "重建 Application State DB";
@@ -566,12 +596,16 @@
 "Replace Unavailable" = "取代不可用";
 "Replace With Clipboard" = "用剪貼簿取代";
 "Repos" = "儲存庫";
+"Requires an initialized SpringBoard RemoteCall session. Auto reapply periodically re-applies the current geometry while this screen is open and active." = "需要已初始化的 SpringBoard RemoteCall 工作階段。自動重新套用會在此畫面開啟且處於作用中狀態時定期重新套用目前的幾何尺寸。";
 "Reset all" = "全部重設";
+"Reset failed (%d)" = "重設失敗（%d）";
+"Reset Island" = "重設動態島";
 "Reset Tweaks" = "重設調整";
 "Responsible for most things related to remotecall." = "負責大部分 RemoteCall 相关功能。";
 "Respring" = "重新啟動 SpringBoard（Respring）";
 "Respring Method" = "Respring 方法";
 "Respring Script, zipmgr, fixing Passcode Themes, and adding App Decryption" = "Respring 指令碼、zipmgr、修復密碼主題及添加應用解密";
+"Respring to apply the capability change. After respringing, reopen lara and initialize RemoteCall to resize the island." = "重新啟動 SpringBoard 以套用功能變更。重新啟動後，請重新開啟 lara 並初始化 RemoteCall 以調整動態島大小。";
 "Respring to see any changes" = "Respring以查看更改";
 "Respring to see changes." = "Respring以查看更改。";
 "Restart lara to apply the new language." = "重新啟動 lara 後新語言才會生效。";
@@ -579,6 +613,7 @@
 "Restore failed" = "還原失敗";
 "Restore Original" = "還原原始內容";
 "Restore Original Icons" = "還原原始圖示";
+"Restored %d view(s)" = "已還原 %d 個檢視";
 "Restored card image. Respring now?" = "已還原卡片圖片。現在Respring嗎？";
 "Restored pass.json" = "已還原 pass.json";
 "Restoring original app icons..." = "正在還原原始應用圖示...";
@@ -588,7 +623,10 @@
 "Retrying exploit initialization" = "正在重試漏洞利用初始化";
 "Risky Tweaks" = "高風險調整";
 "Run Exploit" = "執行漏洞利用";
+"Running Apply Island..." = "正在套用動態島...";
 "Running kernel R/W self-test" = "正在執行核心讀寫自檢";
+"Running Probe Aperture Views..." = "正在探測 Aperture 檢視...";
+"Running Reset Island..." = "正在重設動態島...";
 "Running..." = "正在執行...";
 "Sandbox" = "沙盒";
 "sandbox escape not ready" = "沙盒逃逸尚未就緒";
@@ -644,6 +682,9 @@
 "Spoofing" = "偽裝";
 "SpringBoard" = "SpringBoard";
 "SpringBoard Customizer" = "SpringBoard 自訂";
+"SpringBoard RemoteCall" = "SpringBoard RemoteCall";
+"SpringBoard RemoteCall initialization failed" = "SpringBoard RemoteCall 初始化失敗";
+"SpringBoard RemoteCall ready" = "SpringBoard RemoteCall 已就緒";
 "SpringBoard Tools" = "SpringBoard 工具";
 "Stage Manager" = "幕前調度";
 "Standard" = "標準";
@@ -688,12 +729,14 @@
 "This is a very dangerous tweak to use! If you use an alphanumeric passcode, DO NOT USE THIS TWEAK AT ALL! Please do not turn off \"Show Dock In Stage Manager\" or your device will BOOTLOOP when rotating to landscape! With these two things in mind, you may experience general instability, or other major issues such as app data randomly disappearing. But I guess some funny multitasking features that still make the device relatively unusable are cool? Whatever dude, I'm not here to tell you how to use your own device." = "這是一個非常危險的調整！如果你使用字母數字密碼，請絕對不要使用此調整！請不要關閉“在幕前調度中顯示 Dock”，否則裝置旋轉到橫屏時會無限重新啟動！記住這兩點後，你仍可能遇到一般性的不穩定或其他嚴重問題，例如應用資料隨機消失。不過，一些仍然讓裝置相當難用的多任務功能大概挺酷？隨便吧，我可沒打算教你怎麼用自己的裝置。";
 "This matches Nugget's \"Rebuild SpringBoard Application State DB\" option. It replaces SpringBoard's applicationState.db with an empty file so SpringBoard can rebuild it. You should reboot the device after applying. Respring may leave SpringBoard on a black screen. Rebuilding this DB can also reset some app/widget state, including widget configuration. Continue only if you accept that risk." = "此功能對應 Nugget 的“重建 SpringBoard Application State DB”選項。它用空檔案取代 SpringBoard 的 applicationState.db，以便 SpringBoard 重新產生。應用後應重新啟動裝置。Respring可能導致 SpringBoard 黑畫面。重建此資料庫還可能重設部分應用/小工具狀態，包括小工具設定。僅在你能接受該風險時繼續。";
 "This stuff is risky! You may temporarily break your device, cause it to crash, or even bootloop. Dont say I didnt warn you." = "這些東西有風險！可能會導致裝置暫時損壞、崩潰，甚至無限重新啟動。別說我沒警告你。";
+"This tweak is designed for iPad. It enables the Dynamic Island capability in MobileGestalt, then resizes SpringBoard's SystemAperture views into a horizontal island via RemoteCall. Layout changes are temporary and are reset by a respring or SpringBoard relayout." = "此調整專為 iPad 設計。它會在 MobileGestalt 中啟用動態島功能，然後透過 RemoteCall 將 SpringBoard 的 SystemAperture 檢視調整為適合 iPad 的橫向動態島。版面變更是暫時的，重新啟動 SpringBoard 或重新佈局後會被重設。";
 "This will delete all kernelcache data and remove saved offsets. You will have to refetch the data to use lara again." = "這將刪除所有 Kernelcache 資料並移除已儲存的偏移量。你需要重新獲取資料才能繼續使用 lara。";
 "This will overwrite the target file with the contents of the selected source file. Target size must be >= source size." = "這將用所選源檔案的內容覆寫目標檔案。目標檔案大小必須大於或等於源檔案大小。";
 "Timeout" = "超時";
 "To use UIKit Debug Overlay, double tap the status bar." = "使用 UIKit 除錯覆蓋層時，按兩下狀態欄即可。";
 "Toggle ASLR" = "切換 ASLR";
 "Tools" = "工具";
+"Top inset" = "頂部間距";
 "Tweaks" = "調整";
 "UI Tweaks" = "介面調整";
 "UID (e.g. 501)" = "UID（例如 501）";
@@ -701,6 +744,7 @@
 "Unable to access selected file." = "無法訪問所選檔案。";
 "Unblacklist" = "解除黑名單";
 "Unencrypted" = "未加密";
+"Unknown" = "未知";
 "Unsupported device or iOS build: no signed profile available" = "不支援的裝置或 iOS 版本：沒有可用的已簽章設定";
 "Upload Failed" = "上傳失敗";
 "Upload File" = "上傳檔案";
@@ -730,6 +774,9 @@
 "Warning: If Lara exits while RemoteCall is active, SpringBoard may respring." = "警告：如果在 RemoteCall 活躍時結束 Lara，SpringBoard 可能會Respring。";
 "Welcome to" = "歡迎使用";
 "Whitelist" = "白名單";
+"Wide" = "寬螢幕";
+"Width" = "寬度";
+"Width, height, and top inset are measured in points. Values are clamped to the active window size." = "寬度、高度與頂部間距的單位為點（pt）。數值會被限制在目前作用中視窗大小範圍內。";
 "Working..." = "正在處理...";
 "Writable" = "可寫";
 "write" = "唯寫";

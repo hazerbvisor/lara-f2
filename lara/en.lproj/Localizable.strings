@@ -39,10 +39,13 @@
 "Application State DB cleared. Reboot the device now. Do not rely on respring; it may leave SpringBoard on a black screen. Some widget configuration may be lost." = "Application State DB cleared. Reboot the device now. Do not rely on respring; it may leave SpringBoard on a black screen. Some widget configuration may be lost.";
 "applied %d file(s)" = "applied %d file(s)";
 "applied %d, failed %d" = "applied %d, failed %d";
+"Applied to %d view(s)" = "Applied to %d view(s)";
 "Applied with some errors:\n\n" = "Applied with some errors:\n\n";
 "Apply" = "Apply";
 "Apply Dock Columns" = "Apply Dock Columns";
+"Apply failed (%d)" = "Apply failed (%d)";
 "Apply Home Screen Grid" = "Apply Home Screen Grid";
+"Apply Island" = "Apply Island";
 "Apply Passcode Theme" = "Apply Passcode Theme";
 "Apply Themes" = "Apply Themes";
 "Apply Tweaks" = "Apply Tweaks";
@@ -54,6 +57,8 @@
 "ASLR:" = "ASLR:";
 "Attempted to apply all tweaks!" = "Attempted to apply all tweaks!";
 "Authentication Debug Line" = "Authentication Debug Line";
+"Auto reapply" = "Auto reapply";
+"Auto reapply stopped (%d)" = "Auto reapply stopped (%d)";
 "Backdrops" = "Backdrops";
 "Basic" = "Basic";
 "Blue Notifcation Shadows" = "Blue Notifcation Shadows";
@@ -106,6 +111,7 @@
 "Clears SpringBoard's applicationState.db, applicationState.db-wal, and applicationState.db-shm so SpringBoard rebuilds them. Reboot after applying. Respring may leave SpringBoard on a black screen, and some widget configuration may be lost." = "Clears SpringBoard's applicationState.db, applicationState.db-wal, and applicationState.db-shm so SpringBoard rebuilds them. Reboot after applying. Respring may leave SpringBoard on a black screen, and some widget configuration may be lost.";
 "Close" = "Close";
 "Color" = "Color";
+"Compact" = "Compact";
 "Completed with errors" = "Completed with errors";
 "Confirm" = "Confirm";
 "Continue" = "Continue";
@@ -175,6 +181,7 @@
 "Disable Charge Sound" = "Disable Charge Sound";
 "Disable Dialing Sounds" = "Disable Dialing Sounds";
 "Disable Dynamic Island" = "Disable Dynamic Island";
+"Disable Dynamic Island Capability" = "Disable Dynamic Island Capability";
 "Disable Emojis" = "Disable Emojis";
 "Disable Focus Module" = "Disable Focus Module";
 "Disable Liquid Glass" = "Disable Liquid Glass";
@@ -204,6 +211,10 @@
 "Dock columns" = "Dock columns";
 "Done" = "Done";
 "Dynamic Island" = "Dynamic Island";
+"Dynamic Island (iPad)" = "Dynamic Island (iPad)";
+"Dynamic Island capability" = "Dynamic Island capability";
+"Dynamic Island capability disabled" = "Dynamic Island capability disabled";
+"Dynamic Island capability enabled" = "Dynamic Island capability enabled";
 "e.g. 755" = "e.g. 755";
 "e.g. SpringBoard" = "e.g. SpringBoard";
 "Edit" = "Edit";
@@ -214,6 +225,7 @@
 "Eligibility" = "Eligibility";
 "Emojis — %@" = "Emojis — %@";
 "Enable" = "Enable";
+"Enable Dynamic Island Capability" = "Enable Dynamic Island Capability";
 "Enable Floating Dock" = "Enable Floating Dock";
 "Enable Grid App Switcher (Broken animation)" = "Enable Grid App Switcher (Broken animation)";
 "Enable Helvetica Font" = "Enable Helvetica Font";
@@ -269,6 +281,7 @@
 "Failed to restore MobileGestalt!" = "Failed to restore MobileGestalt!";
 "Failed to restore pass.json" = "Failed to restore pass.json";
 "Failed to Stash KRW" = "Failed to Stash KRW";
+"Failed to update MobileGestalt!" = "Failed to update MobileGestalt!";
 "Failed to update pass.json" = "Failed to update pass.json";
 "Failed. Check logs." = "Failed. Check logs.";
 "Failed: %@" = "Failed: %@";
@@ -294,11 +307,13 @@
 "Fonts & Icons" = "Fonts & Icons";
 "Force RTL Layout" = "Force RTL Layout";
 "Found" = "Found";
+"Found %d aperture view(s)" = "Found %d aperture view(s)";
 "Found %d matched paths." = "Found %d matched paths.";
 "Frontend rewrite" = "Frontend rewrite";
 "Full" = "Full";
 "Function (symbol or 0xaddr)" = "Function (symbol or 0xaddr)";
 "Generic Youtube Tweaks" = "Generic Youtube Tweaks";
+"Geometry" = "Geometry";
 "Gestalt File" = "Gestalt File";
 "Get Info" = "Get Info";
 "Get the needed hashes for Pocket Poster without the need of a PC." = "Get the needed hashes for Pocket Poster without the need of a PC.";
@@ -312,6 +327,7 @@
 "Grooming leak memory: %d MB held" = "Grooming leak memory: %d MB held";
 "Group" = "Group";
 "Hardware-Oriented Features" = "Hardware-Oriented Features";
+"Height" = "Height";
 "Helped me with offsets and lots of other stuff" = "Helped me with offsets and lots of other stuff";
 "Hide Delete Icon" = "Hide Delete Icon";
 "Hide DND Icon" = "Hide DND Icon";
@@ -351,8 +367,12 @@
 "Information" = "Information";
 "Initalize RemoteCall" = "Initalize RemoteCall";
 "Initialize SBX first. This icon themer uses SBX-backed file reads and writes, then restores backups after the respring fixup." = "Initialize SBX first. This icon themer uses SBX-backed file reads and writes, then restores backups after the respring fixup.";
+"Initialize SpringBoard RemoteCall" = "Initialize SpringBoard RemoteCall";
 "Initialize System" = "Initialize System";
+"Initialize system first" = "Initialize system first";
 "Initialize VFS" = "Initialize VFS";
+"Initializing SpringBoard RemoteCall..." = "Initializing SpringBoard RemoteCall...";
+"Initializing..." = "Initializing...";
 "Inspiration." = "Inspiration.";
 "Inspired by Nugget's \"Show Hidden Icons on Home Screen\" tweak. Writes SBIconVisibility to GlobalPreferences. This may not take effect until SpringBoard's Application State DB is rebuilt." = "Inspired by Nugget's \"Show Hidden Icons on Home Screen\" tweak. Writes SBIconVisibility to GlobalPreferences. This may not take effect until SpringBoard's Application State DB is rebuilt.";
 "Installed Apps" = "Installed Apps";
@@ -366,6 +386,7 @@
 "Invalid Serialized Property List" = "Invalid Serialized Property List";
 "iOS 16 tip: Open Control Center after tapping Initialize RemoteCall. This significantly improves the success rate and speed." = "iOS 16 tip: Open Control Center after tapping Initialize RemoteCall. This significantly improves the success rate and speed.";
 "iOS 16 Warning" = "iOS 16 Warning";
+"iPad Bar" = "iPad Bar";
 "iPad Pro 11-inch (4th Gen)" = "iPad Pro 11-inch (4th Gen)";
 "iPad Pro 11-inch (4th Gen, Cellular)" = "iPad Pro 11-inch (4th Gen, Cellular)";
 "iPad Pro 11-inch (M4)" = "iPad Pro 11-inch (M4)";
@@ -433,10 +454,13 @@
 "Metal HUD in All Apps" = "Metal HUD in All Apps";
 "MIG filter bypass" = "MIG filter bypass";
 "MobileGestalt" = "MobileGestalt";
+"MobileGestalt CacheExtra is missing." = "MobileGestalt CacheExtra is missing.";
+"MobileGestalt Capability" = "MobileGestalt Capability";
 "MobileGestalt is not vaild! Please restart the app." = "MobileGestalt is not vaild! Please restart the app.";
 "Modifies launchd's disabled.plist via RemoteCall to prevent OTA update daemons from running. A reboot is required for changes to take effect." = "Modifies launchd's disabled.plist via RemoteCall to prevent OTA update daemons from running. A reboot is required for changes to take effect.";
 "Modify Offsets" = "Modify Offsets";
 "Modifying MobileGestalt is INCREDIBLY DANGEROUS and may lead to your device getting bricked. Do NOT touch anything in here unless you are absoluetely sure you know what you are doing!" = "Modifying MobileGestalt is INCREDIBLY DANGEROUS and may lead to your device getting bricked. Do NOT touch anything in here unless you are absoluetely sure you know what you are doing!";
+"Modifying MobileGestalt is risky. The capability change requires a respring; the island geometry is resized separately through RemoteCall." = "Modifying MobileGestalt is risky. The capability change requires a respring; the island geometry is resized separately through RemoteCall.";
 "Mono" = "Mono";
 "Name cannot be empty." = "Name cannot be empty.";
 "Name cannot contain '/'." = "Name cannot contain '/'.";
@@ -457,6 +481,8 @@
 "No pass.json backup" = "No pass.json backup";
 "No repos added yet." = "No repos added yet.";
 "No Saved Token." = "No Saved Token.";
+"No SystemAperture views found. Check the logs." = "No SystemAperture views found. Check the logs.";
+"No SystemAperture views found. Probe and check the logs." = "No SystemAperture views found. Probe and check the logs.";
 "No themes matched your search." = "No themes matched your search.";
 "not .ttc" = "not .ttc";
 "Not available when a debugger is attached." = "Not available when a debugger is attached.";
@@ -464,6 +490,7 @@
 "Not eligible" = "Not eligible";
 "Not enough icons for preview" = "Not enough icons for preview";
 "Not found" = "Not found";
+"Not initialized" = "Not initialized";
 "Not loaded" = "Not loaded";
 "NOTE: You will have to click \"Run Exploit\" before you can fetch kernelcache.\n\nDeleting and refetching kernelcache may fix some issues. Try doing this before opening a GitHub issue or asking for support in our [Discord](https://discord.gg/gw8PcRF3Jr) server." = "NOTE: You will have to click \"Run Exploit\" before you can fetch kernelcache.\n\nDeleting and refetching kernelcache may fix some issues. Try doing this before opening a GitHub issue or asking for support in our [Discord](https://discord.gg/gw8PcRF3Jr) server.";
 "Notes Debug Mode" = "Notes Debug Mode";
@@ -525,6 +552,8 @@
 "Preparing LZFSE leak trigger" = "Preparing LZFSE leak trigger";
 "preparing passcode theme..." = "preparing passcode theme...";
 "Preview" = "Preview";
+"Probe Aperture Views" = "Probe Aperture Views";
+"Probe failed (%d)" = "Probe failed (%d)";
 "Process" = "Process";
 "Process name" = "Process name";
 "Process: " = "Process: ";
@@ -532,6 +561,7 @@
 "read" = "read";
 "read-write" = "read-write";
 "Readable" = "Readable";
+"Ready" = "Ready";
 "Reboot your device to see any changes" = "Reboot your device to see any changes";
 "Rebuild" = "Rebuild";
 "Rebuild Application State DB" = "Rebuild Application State DB";
@@ -566,12 +596,16 @@
 "Replace Unavailable" = "Replace Unavailable";
 "Replace With Clipboard" = "Replace With Clipboard";
 "Repos" = "Repos";
+"Requires an initialized SpringBoard RemoteCall session. Auto reapply periodically re-applies the current geometry while this screen is open and active." = "Requires an initialized SpringBoard RemoteCall session. Auto reapply periodically re-applies the current geometry while this screen is open and active.";
 "Reset all" = "Reset all";
+"Reset failed (%d)" = "Reset failed (%d)";
+"Reset Island" = "Reset Island";
 "Reset Tweaks" = "Reset Tweaks";
 "Responsible for most things related to remotecall." = "Responsible for most things related to remotecall.";
 "Respring" = "Respring";
 "Respring Method" = "Respring Method";
 "Respring Script, zipmgr, fixing Passcode Themes, and adding App Decryption" = "Respring Script, zipmgr, fixing Passcode Themes, and adding App Decryption";
+"Respring to apply the capability change. After respringing, reopen lara and initialize RemoteCall to resize the island." = "Respring to apply the capability change. After respringing, reopen lara and initialize RemoteCall to resize the island.";
 "Respring to see any changes" = "Respring to see any changes";
 "Respring to see changes." = "Respring to see changes.";
 "Restart lara to apply the new language." = "Restart lara to apply the new language.";
@@ -579,6 +613,7 @@
 "Restore failed" = "Restore failed";
 "Restore Original" = "Restore Original";
 "Restore Original Icons" = "Restore Original Icons";
+"Restored %d view(s)" = "Restored %d view(s)";
 "Restored card image. Respring now?" = "Restored card image. Respring now?";
 "Restored pass.json" = "Restored pass.json";
 "Restoring original app icons..." = "Restoring original app icons...";
@@ -588,7 +623,10 @@
 "Retrying exploit initialization" = "Retrying exploit initialization";
 "Risky Tweaks" = "Risky Tweaks";
 "Run Exploit" = "Run Exploit";
+"Running Apply Island..." = "Running Apply Island...";
 "Running kernel R/W self-test" = "Running kernel R/W self-test";
+"Running Probe Aperture Views..." = "Running Probe Aperture Views...";
+"Running Reset Island..." = "Running Reset Island...";
 "Running..." = "Running...";
 "Sandbox" = "Sandbox";
 "sandbox escape not ready" = "sandbox escape not ready";
@@ -644,6 +682,9 @@
 "Spoofing" = "Spoofing";
 "SpringBoard" = "SpringBoard";
 "SpringBoard Customizer" = "SpringBoard Customizer";
+"SpringBoard RemoteCall" = "SpringBoard RemoteCall";
+"SpringBoard RemoteCall initialization failed" = "SpringBoard RemoteCall initialization failed";
+"SpringBoard RemoteCall ready" = "SpringBoard RemoteCall ready";
 "SpringBoard Tools" = "SpringBoard Tools";
 "Stage Manager" = "Stage Manager";
 "Standard" = "Standard";
@@ -688,12 +729,14 @@
 "This is a very dangerous tweak to use! If you use an alphanumeric passcode, DO NOT USE THIS TWEAK AT ALL! Please do not turn off \"Show Dock In Stage Manager\" or your device will BOOTLOOP when rotating to landscape! With these two things in mind, you may experience general instability, or other major issues such as app data randomly disappearing. But I guess some funny multitasking features that still make the device relatively unusable are cool? Whatever dude, I'm not here to tell you how to use your own device." = "This is a very dangerous tweak to use! If you use an alphanumeric passcode, DO NOT USE THIS TWEAK AT ALL! Please do not turn off \"Show Dock In Stage Manager\" or your device will BOOTLOOP when rotating to landscape! With these two things in mind, you may experience general instability, or other major issues such as app data randomly disappearing. But I guess some funny multitasking features that still make the device relatively unusable are cool? Whatever dude, I'm not here to tell you how to use your own device.";
 "This matches Nugget's \"Rebuild SpringBoard Application State DB\" option. It replaces SpringBoard's applicationState.db with an empty file so SpringBoard can rebuild it. You should reboot the device after applying. Respring may leave SpringBoard on a black screen. Rebuilding this DB can also reset some app/widget state, including widget configuration. Continue only if you accept that risk." = "This matches Nugget's \"Rebuild SpringBoard Application State DB\" option. It replaces SpringBoard's applicationState.db with an empty file so SpringBoard can rebuild it. You should reboot the device after applying. Respring may leave SpringBoard on a black screen. Rebuilding this DB can also reset some app/widget state, including widget configuration. Continue only if you accept that risk.";
 "This stuff is risky! You may temporarily break your device, cause it to crash, or even bootloop. Dont say I didnt warn you." = "This stuff is risky! You may temporarily break your device, cause it to crash, or even bootloop. Dont say I didnt warn you.";
+"This tweak is designed for iPad. It enables the Dynamic Island capability in MobileGestalt, then resizes SpringBoard's SystemAperture views into a horizontal island via RemoteCall. Layout changes are temporary and are reset by a respring or SpringBoard relayout." = "This tweak is designed for iPad. It enables the Dynamic Island capability in MobileGestalt, then resizes SpringBoard's SystemAperture views into a horizontal island via RemoteCall. Layout changes are temporary and are reset by a respring or SpringBoard relayout.";
 "This will delete all kernelcache data and remove saved offsets. You will have to refetch the data to use lara again." = "This will delete all kernelcache data and remove saved offsets. You will have to refetch the data to use lara again.";
 "This will overwrite the target file with the contents of the selected source file. Target size must be >= source size." = "This will overwrite the target file with the contents of the selected source file. Target size must be >= source size.";
 "Timeout" = "Timeout";
 "To use UIKit Debug Overlay, double tap the status bar." = "To use UIKit Debug Overlay, double tap the status bar.";
 "Toggle ASLR" = "Toggle ASLR";
 "Tools" = "Tools";
+"Top inset" = "Top inset";
 "Tweaks" = "Tweaks";
 "UI Tweaks" = "UI Tweaks";
 "UID (e.g. 501)" = "UID (e.g. 501)";
@@ -701,6 +744,7 @@
 "Unable to access selected file." = "Unable to access selected file.";
 "Unblacklist" = "Unblacklist";
 "Unencrypted" = "Unencrypted";
+"Unknown" = "Unknown";
 "Unsupported device or iOS build: no signed profile available" = "Unsupported device or iOS build: no signed profile available";
 "Upload Failed" = "Upload Failed";
 "Upload File" = "Upload File";
@@ -730,6 +774,9 @@
 "Warning: If Lara exits while RemoteCall is active, SpringBoard may respring." = "Warning: If Lara exits while RemoteCall is active, SpringBoard may respring.";
 "Welcome to" = "Welcome to";
 "Whitelist" = "Whitelist";
+"Wide" = "Wide";
+"Width" = "Width";
+"Width, height, and top inset are measured in points. Values are clamped to the active window size." = "Width, height, and top inset are measured in points. Values are clamped to the active window size.";
 "Working..." = "Working...";
 "Writable" = "Writable";
 "write" = "write";

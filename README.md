@@ -112,6 +112,10 @@ Deep dives:
 
 * File Manager (vfs namecache lookups, recursive search, file info/edit, upload/paste/share)
 * SpringBoard Customizer, Liquid Glass tweaks, dirtyZero tweak collection
+* **Dynamic Island (iPad)** — enables the MobileGestalt Dynamic Island capability and uses
+  SpringBoard RemoteCall to resize iPadOS 27 SystemAperture curtains/containers into an
+  adjustable horizontal, iPad-fitting island (temporary layout changes; no kernel code hooks,
+  RO-zone writes, or kernel persistence)
 * Passcode Themes (import `.passthm`/`.zip`, gallery/repos), Card Overwrite, Font Overwrite
 * MobileGestalt editor, SystemColor Patcher, Show Hidden Icons, App Decrypt, JIT Enabler
 * 3 App Bypass, Unblacklist, VarClean, Custom Overwrite, OTA Updates, Screen Time, Extra Tools
@@ -121,7 +125,7 @@ Deep dives:
 
 * English remains the default and source language; all UI strings fall back to English.
 * **Simplified Chinese (`zh-Hans`)** and **Traditional Chinese (`zh-Hant`)** localizations
-  shipped as standard `Localizable.strings` resources (735 entries each; covers main screen,
+  shipped as standard `Localizable.strings` resources (782 entries each; covers main screen,
   Settings/About/Credits, alerts, status/progress messages, tweak sections, labels, warnings).
 * **Settings → Language** picker: Follow System (default), English, 简体中文 (Simplified
   Chinese), 繁體中文 (Traditional Chinese). The choice is stored in `AppleLanguages` and
