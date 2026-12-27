@@ -1,0 +1,42 @@
+# Codemagic CI configuration for lara-f2.
+# Builds an unsigned IPA with the same pipeline as .github/workflows/build.yml.
+workflows:
+  ios-unsigned:
+    name: iOS unsigned IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+
+    environment:
+      xcode: latest
+
+    triggering:
+      events:
+        - push
+        - pull_request
+      branch_patterns:
+        - pattern: main
+          include: true
+          source: true
+        - pattern: main
+          include: true
+          source: false
+      cancel_previous_builds: true
+
+    scripts:
+      - name: Show Xcode version
+        script: xcodebuild -version
+      - name: Install packaging tools
+        script: |
+          command -v ldid >/dev/null 2>&1 || brew install ldid
+          command -v xcpretty >/dev/null 2>&1 || brew install xcpretty
+      - name: Build unsigned IPA
+        script: |
+          chmod +x scripts/build_ipa.sh
+          ./scripts/build_ipa.sh
+      - name: Generate SHA-256 checksum
+        script: |
+          (cd build && shasum -a 256 lara.ipa > lara.ipa.sha256)
+
+    artifacts:
+      - build/lara.ipa
+      - build/lara.ipa.sha256
